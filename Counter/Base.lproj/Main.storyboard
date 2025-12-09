@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
-    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
@@ -13,12 +13,25 @@
             <objects>
                 <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="Counter" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cj2-l9-wvN">
-                                <rect key="frame" x="248" y="733" width="89" height="51"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="huh-vy-CLo">
+                                <rect key="frame" x="181" y="304" width="78" height="348"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="128"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ked-i0-A6v">
+                                <rect key="frame" x="60" y="813" width="89" height="51"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="filled" image="minus" catalog="system" buttonSize="large"/>
+                                <connections>
+                                    <action selector="buttonMinus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="LU1-Zr-xfV"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cj2-l9-wvN">
+                                <rect key="frame" x="291" y="813" width="89" height="51"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="filled" image="plus" catalog="system" buttonSize="large">
                                     <color key="baseBackgroundColor" systemColor="systemRedColor"/>
@@ -27,42 +40,46 @@
                                     <action selector="buttonPlus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="815-jI-cHN"/>
                                 </connections>
                             </button>
-                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ked-i0-A6v">
-                                <rect key="frame" x="56" y="733" width="89" height="51"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="filled" image="minus" catalog="system" buttonSize="large"/>
-                                <connections>
-                                    <action selector="buttonMinus:" destination="BYZ-38-t0r" eventType="touchUpInside" id="LU1-Zr-xfV"/>
-                                </connections>
-                            </button>
-                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="l1L-VH-BbO">
-                                <rect key="frame" x="165" y="733" width="63" height="51"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="l1L-VH-BbO">
+                                <rect key="frame" x="189" y="813" width="63" height="50"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="50" id="ybv-LL-OLG"/>
+                                </constraints>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="gray" image="arrow.clockwise" catalog="system" buttonSize="large"/>
                                 <connections>
                                     <action selector="refreshButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="jdZ-ZL-MaC"/>
                                 </connections>
                             </button>
-                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" editable="NO" text="title" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="0dZ-jP-AuI">
-                                <rect key="frame" x="16" y="118" width="361" height="128"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" text="title" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="0dZ-jP-AuI">
+                                <rect key="frame" x="20" y="214" width="400" height="90"/>
                                 <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="90" id="D1e-xh-TRH"/>
+                                </constraints>
                                 <color key="textColor" systemColor="labelColor"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="24"/>
                                 <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
                             </textView>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="huh-vy-CLo">
-                                <rect key="frame" x="16" y="281" width="361" height="272"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="128"/>
-                                <nil key="textColor"/>
-                                <nil key="highlightedColor"/>
-                            </label>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="huh-vy-CLo" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="3il-zc-Y7U"/>
+                            <constraint firstItem="l1L-VH-BbO" firstAttribute="leading" secondItem="ked-i0-A6v" secondAttribute="trailing" constant="21" id="3oc-Jq-pQh"/>
+                            <constraint firstItem="cj2-l9-wvN" firstAttribute="leading" secondItem="l1L-VH-BbO" secondAttribute="trailing" constant="20" id="5fz-uc-OSV"/>
+                            <constraint firstItem="l1L-VH-BbO" firstAttribute="centerY" secondItem="cj2-l9-wvN" secondAttribute="centerY" id="7BJ-iQ-VCh"/>
+                            <constraint firstItem="0dZ-jP-AuI" firstAttribute="centerX" secondItem="l1L-VH-BbO" secondAttribute="centerX" id="7Dw-cp-gK2"/>
+                            <constraint firstItem="huh-vy-CLo" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="AB4-zn-Tmb"/>
+                            <constraint firstItem="l1L-VH-BbO" firstAttribute="top" secondItem="ked-i0-A6v" secondAttribute="top" id="Bff-jC-Npm"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="l1L-VH-BbO" secondAttribute="bottom" constant="25" id="DpG-Aq-ypC"/>
+                            <constraint firstItem="l1L-VH-BbO" firstAttribute="centerY" secondItem="ked-i0-A6v" secondAttribute="centerY" id="G5W-Ub-C0U"/>
+                            <constraint firstItem="l1L-VH-BbO" firstAttribute="top" secondItem="cj2-l9-wvN" secondAttribute="top" id="LqB-zk-uMs"/>
+                            <constraint firstItem="0dZ-jP-AuI" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="eVS-Ym-Hax"/>
+                            <constraint firstItem="0dZ-jP-AuI" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leadingMargin" id="tmW-JK-kmM"/>
+                            <constraint firstItem="huh-vy-CLo" firstAttribute="top" secondItem="0dZ-jP-AuI" secondAttribute="bottom" id="toM-py-p3M"/>
+                            <constraint firstItem="0dZ-jP-AuI" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="90" id="yZi-Xw-KV0"/>
+                        </constraints>
                     </view>
                     <connections>
                         <outlet property="labelCount" destination="huh-vy-CLo" id="MUK-Iy-FyY"/>
@@ -71,7 +88,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="139.69465648854961" y="136.61971830985917"/>
+            <point key="canvasLocation" x="137.31343283582089" y="136.6132723112128"/>
         </scene>
     </scenes>
     <resources>
@@ -85,7 +102,7 @@
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
         <systemColor name="systemRedColor">
-            <color red="1" green="0.2196078431372549" blue="0.23529411764705882" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="1" green="0.23137254900000001" blue="0.18823529410000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>
